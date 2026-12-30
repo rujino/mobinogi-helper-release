@@ -1,5 +1,7 @@
 # Mobinogi Helper
 
+> An AI agent harness for Mabinogi Mobile
+
 마비노기 모바일 PC판에서 쓰는 비공식 앱이에요. **넥슨과 관계없는 개인 제작 앱**이고, 지금은 시험판이에요.
 
 ## 설치
